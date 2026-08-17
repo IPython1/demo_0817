@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/api/http.ts","./src/router/index.ts","./src/stores/cart.ts","./src/stores/catalog.ts","./src/stores/orders.ts","./src/stores/payments.ts","./src/types/domain.ts","./src/app.vue","./src/views/cartview.vue","./src/views/orderview.vue","./src/views/productdetailview.vue","./src/views/productlistview.vue"],"version":"5.9.3"}
